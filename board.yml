@@ -1,0 +1,6 @@
+board:
+  name: my_h743_board
+  full_name: My H743 Board
+  vendor: custom
+  socs:
+    - name: stm32h743xx
